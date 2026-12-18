@@ -7,17 +7,29 @@
 
   ## What we build
 
-  - **Laqi Order Status Workflows**
+  - **[Laqi Order Status Workflows](https://laqi-logistics.com/plugins/laqi-order-status-workflows/)**
     Visual automation for order routing, follow-up, integrations, and controlled bulk actions.
 
-  - **Laqi Unit Stock Manager**
+  - **[Laqi Unit Stock Manager](https://laqi-logistics.com/plugins/laqi-unit-stock-manager/)**
     Shared inventory pools for products and variations sold in different units and package sizes.
 
-  - **Laqi CSV Order Status Changer**
+  - **[Laqi CSV Order Status Changer](https://laqi-logistics.com/plugins/csv-order-status-changer/)**
     Bulk order status updates from a CSV upload.
 
-  - **Laqi Product Data Checks**
+  - **[Laqi Product Data Checks](https://laqi-logistics.com/plugins/laqi-product-data-checks/)**
     Scan your catalogue for missing or inconsistent product data that can cause fulfilment problems.
+
+  - **[Laqi Product Bundles](https://laqi-logistics.com/plugins/laqi-product-bundles/)**
+    Sell fixed kits and let shoppers build their own assortments or gift boxes.
+
+  - **[Laqi Backorder & Pre-Order Desk](https://laqi-logistics.com/plugins/laqi-backorder-preorder-desk/)**
+    Track waiting order items, manage promised dates, and keep shoppers informed.
+
+  - **[Laqi Pricing and Promotions](https://laqi-logistics.com/plugins/laqi-pricing-promotions/)**
+    Schedule automatic discounts and run bundle and gift campaigns.
+
+  - **[Laqi Returns Processing Desk](https://laqi-logistics.com/plugins/laqi-returns-processing-desk/)**
+    Record and inspect returns, review refunds, and create replacement or exchange drafts.
 
   [Explore our plugins →](https://laqi-logistics.com/plugins/)
 
